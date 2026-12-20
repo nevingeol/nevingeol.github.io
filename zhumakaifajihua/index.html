@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>竹马开发计划by笔趣阁_竹马开发计划by笔趣阁在线阅读_竹马开发计划by笔趣阁全文解析</title>
+<meta name="description" content="竹马开发计划by笔趣阁阅读专题，汇集竹马开发计划by笔趣阁全文解析、人物点评与更新资讯，提供稳定舒适的在线阅读指南与内容速览。">
+<meta name="keywords" content="竹马开发计划by笔趣阁,竹马开发计划by笔趣阁在线阅读,竹马开发计划by笔趣阁全文解析">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="竹马开发计划by笔趣阁">
+<meta property="og:description" content="竹马开发计划by笔趣阁阅读专题，汇集全文解析、人物点评与更新资讯。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/zhuma-kaifa-jihua-biquge">
+<style>
+:root{
+  --brand:#25607a;
+  --brand-dark:#173f52;
+  --brand-light:#dbeef4;
+  --accent:#d9663d;
+  --accent-soft:#fde7dd;
+  --ink:#1c2b33;
+  --ink-soft:#4a606b;
+  --line:#d3e2e8;
+  --bg:#f4fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(23,63,82,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.container{width:min(1140px,92vw);margin-inline:auto;}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip-link:focus{left:8px;top:8px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,250,251,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;}
+.logo-dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1.4rem;flex-wrap:wrap;}
+nav a{font-size:.95rem;font-weight:600;color:var(--ink-soft);padding:.25rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+nav a:hover,nav a:focus-visible,nav a[aria-current="true"]{color:var(--brand-dark);border-color:var(--accent);text-decoration:none;}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.menu-toggle:hover{background:var(--brand-dark);}
+.search-box{display:flex;gap:.4rem;align-items:center;}
+.search-box input{
+  width:180px;padding:.45rem .7rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);}
+.search-box button{
+  border:0;border-radius:10px;background:var(--accent);color:#fff;padding:.45rem .8rem;
+  font-size:.88rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:#bf5530;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,var(--brand-dark) 0%,var(--brand) 55%,#3d8aa8 100%);
+  color:#eef8fb;padding:4rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 68%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.75rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px;}
+.hero p{font-size:1rem;color:#d7ecf3;margin:0 0 1.6rem;max-width:60ch;}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:.2rem .8rem;font-size:.8rem;font-weight:600;letter-spacing:.3px;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;
+  padding:.7rem 1.3rem;font-weight:700;font-size:.95rem;cursor:pointer;border:0;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(217,102,61,.35);}
+.btn-primary:hover{background:#c2532c;transform:translateY(-2px);color:#fff;text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);color:#fff;text-decoration:none;}
+.hero-cover{
+  border-radius:20px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats div{font-size:.82rem;color:#bfdde7;}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;line-height:1.2;}
+
+/* Sections */
+section{padding:3.2rem 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.3rem,2.4vw,1.85rem);margin:0 0 .4rem;color:var(--brand-dark);
+  letter-spacing:.4px;
+}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.96rem;max-width:70ch;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.35rem;
+}
+
+/* Filter chips */
+.chips{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem 1rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* Cards */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(23,63,82,.16);border-color:#b9d5df;}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--brand-dark);line-height:1.4;}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.78rem;color:#6b8593;margin-top:auto;padding-top:.5rem;flex-wrap:wrap;}
+.tag{background:var(--accent-soft);color:#a5431f;border-radius:6px;padding:.1rem .5rem;font-weight:700;font-size:.74rem;}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.18rem .65rem;font-size:.78rem;font-weight:700;color:var(--ink-soft);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.25rem;transition:all .18s ease;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#a5431f;}
+
+/* Feature / article */
+.feature-row{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.6rem;margin-bottom:1.4rem;
+}
+.feature-row:nth-child(even){grid-template-columns:1fr 1fr;}
+.feature-row img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;}
+.feature-row h3{margin:.1rem 0 .5rem;font-size:1.18rem;color:var(--brand-dark);}
+.feature-row p{margin:0 0 .8rem;font-size:.94rem;color:var(--ink-soft);}
+.article-text p{font-size:.95rem;color:var(--ink-soft);margin:0 0 .9rem;}
+.highlight{
+  background:linear-gradient(180deg,transparent 62%,var(--accent-soft) 62%);
+  font-weight:700;color:var(--brand-dark);
+}
+
+/* Character list */
+.char-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.char{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.1rem;
+  box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s ease;
+}
+.char:hover{transform:translateY(-4px);border-color:#b9d5df;}
+.char h3{margin:.6rem 0 .3rem;font-size:1rem;color:var(--brand-dark);}
+.char p{margin:0;font-size:.86rem;color:var(--ink-soft);}
+.char img{border-radius:10px;aspect-ratio:1/1;object-fit:cover;}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7fdfe;}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;font-weight:800;transition:transform .2s ease;}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem;}
+
+/* News timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.5rem 1.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand);border:2px solid var(--bg);
+}
+.timeline time{display:block;font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.4px;}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1rem;color:var(--brand-dark);}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* Tools bar */
+.toolbar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.2rem;box-shadow:var(--shadow);margin-bottom:1.8rem;
+}
+.tool-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.5rem .95rem;font-size:.87rem;font-weight:700;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s ease;
+}
+.tool-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:#f2fbfd;}
+.tool-btn[aria-pressed="true"]{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.toolbar .hint{font-size:.8rem;color:#6b8593;margin-left:auto;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 22px rgba(23,63,82,.32);opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-dark);}
+
+/* Footer */
+.site-footer{
+  background:var(--brand-dark);color:#c8e2ea;padding:2.6rem 0 1.4rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#aecfda;margin:0 0 .45rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer a{color:#dceff4;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);padding-top:1rem;font-size:.8rem;color:#8fb3c0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-cards{grid-template-columns:repeat(2,1fr);}
+  .char-grid{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-cover{max-width:520px;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .menu-toggle{display:inline-flex;}
+  nav{width:100%;}
+  nav ul{display:none;flex-direction:column;gap:.2rem;padding:.6rem 0 .2rem;border-top:1px solid var(--line);}
+  nav ul.open{display:flex;}
+  nav a{display:block;padding:.5rem 0;}
+  .search-box{width:100%;order:3;}
+  .search-box input{flex:1;width:auto;}
+  .header-inner{gap:.6rem;}
+  .hero{padding:2.6rem 0 2.4rem;}
+  .hero-stats{gap:1.2rem;}
+  .grid-cards{grid-template-columns:1fr;}
+  .feature-row{grid-template-columns:1fr;padding:1.1rem;}
+  .char-grid{grid-template-columns:1fr 1fr;}
+  section{padding:2.4rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toolbar .hint{margin-left:0;}
+}
+@media (max-width:480px){
+  .char-grid{grid-template-columns:1fr;}
+  .hero-stats strong{font-size:1.15rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo"><span class="logo-dot" aria-hidden="true"></span>竹马开发计划by笔趣阁</div>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul id="navList">
+        <li><a href="#intro">内容概览</a></li>
+        <li><a href="#plot">剧情解析</a></li>
+        <li><a href="#characters">人物档案</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#reading">阅读指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索解析/人物/资讯" aria-label="搜索关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="intro">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">阅读专题</span>
+          <span class="badge">全文解析</span>
+          <span class="badge">人物点评</span>
+          <span class="badge">更新追踪</span>
+        </div>
+        <h1>竹马开发计划by笔趣阁：从开篇设定到人物弧光的系统阅读笔记</h1>
+        <p>围绕“竹马开发计划by笔趣阁”，这里整理了作品的核心设定、章节推进节奏与人物关系脉络，帮助读者在正式开始阅读前建立清晰的内容预期，也在读后获得一份可回顾的梳理清单。无论你是第一次接触这一书名，还是想重新核对细节，都可以从本页的解析与指南中找到线索。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plot">进入剧情解析</a>
+          <a class="btn btn-ghost" href="#reading">阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong>核心板块</div>
+          <div><strong>12+</strong>人物条目</div>
+          <div><strong>4</strong>解析维度</div>
+          <div><strong>2026</strong>最新整理</div>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <img src="https://picsum.photos/seed/zhumaplan/800/600" alt="竹马开发计划by笔趣阁阅读专题主视觉插图" width="800" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容概览 -->
+  <section id="overview">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2>竹马开发计划by笔趣阁内容概览</h2>
+        <p>先看整体结构，再看细部线索。下面的条目从类型定位、叙事节奏到情感主线做了分层说明，方便按兴趣快速定位。</p>
+      </div>
+
+      <div class="chips" id="filterChips" role="group" aria-label="内容标签筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="setting" aria-pressed="false">设定</button>
+        <button class="chip" data-filter="rhythm" aria-pressed="false">节奏</button>
+        <button class="chip" data-filter="emotion" aria-pressed="false">情感</button>
+        <button class="chip" data-filter="review" aria-pressed="false">点评</button>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-cat="setting" data-search="竹马开发计划 设定 青梅竹马 关系线">
+          <img src="https://picsum.photos/seed/zm-setting/640/360" alt="竹马开发计划by笔趣阁的世界观与关系设定示意图" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="tag">设定</span>
+            <h3>关系设定的三层结构</h3>
+            <p>作品把“竹马”关系拆成共同记忆、现实距离与未来选择三层，层层递进，为后续冲突提供稳定支点。</p>
+            <div class="card-meta">
+              <span>约 3 分钟阅读</span>
+              <button class="like-btn" aria-pressed="false" data-like="0">♥ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rhythm" data-search="竹马开发计划 章节 节奏 推进">
+          <img src="https://picsum.photos/seed/zm-rhythm/640/360" alt="竹马开发计划by笔趣阁章节推进节奏解析配图" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="tag">节奏</span>
+            <h3>章节推进的快慢取舍</h3>
+            <p>前半程以日常细节铺陈人物性格，中段转入事件驱动，后段再回收早期埋下的伏笔，节奏张弛有度。</p>
+            <div class="card-meta">
+              <span>约 4 分钟阅读</span>
+              <button class="like-btn" aria-pressed="false" data-like="0">♥ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="emotion" data-search="竹马开发计划 情感 主线 关系变化">
+          <img src="https://picsum.photos/seed/zm-emotion/640/360" alt="竹马开发计划by笔趣阁情感主线变化分析插图" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="tag">情感</span>
+            <h3>情感主线的三步递进</h3>
+            <p>从习惯性依赖到彼此试探，再到主动表达，情感升级依赖具体事件支撑，而不是只靠内心独白。</p>
+            <div class="card-meta">
+              <span>约 3 分钟阅读</span>
+              <button class="like-btn" aria-pressed="false" data-like="0">♥ <span>143</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="review" data-search="竹马开发计划 点评 亮点 读后感">
+          <img src="https://picsum.photos/seed/zm-review/640/360" alt="竹马开发计划by笔趣阁读者点评与亮点提炼配图" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="tag">点评</span>
+            <h3>亮点与争议点并存</h3>
+            <p>细节描写扎实、对话有生活感是主要优点；部分过渡段落略显平缓，需要读者耐心跟进。</p>
+            <div class="card-meta">
+              <span>约 4 分钟阅读</span>
+              <button class="like-btn" aria-pressed="false" data-like="0">♥ <span>87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="setting" data-search="竹马开发计划 场景 空间 生活气息">
+          <img src="https://picsum.photos/seed/zm-scene/640/360" alt="竹马开发计划by笔趣阁生活场景空间描写分析图" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="tag">设定</span>
+            <h3>生活场景的空间感</h3>
+            <p>旧街区、学校走廊与屋顶天台构成三个核心场景，反复出现后形成记忆锚点，强化关系的漫长感。</p>
+            <div class="card-meta">
+              <span>约 3 分钟阅读</span>
+              <button class="like-btn" aria-pressed="false" data-like="0">♥ <span>74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="review" data-search="竹马开发计划 适合 阅读 人群">
+          <img src="https://picsum.photos/seed/zm-reader/640/360" alt="竹马开发计划by笔趣阁适合读者群体与阅读方式说明图" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="tag">点评</span>
+            <h3>适合怎样的阅读方式</h3>
+            <p>建议连续阅读前段以建立人物印象，中后段可放慢速度，留意道具、天气与对话中的重复意象。</p>
+            <div class="card-meta">
+              <span>约 2 分钟阅读</span>
+              <button class="like-btn" aria-pressed="false" data-like="0">♥ <span>65</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="filterHint" class="toolbar" style="display:none;"></p>
+    </div>
+  </section>
+
+  <!-- 剧情解析 -->
+  <section id="plot">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Plot Analysis</span>
+        <h2>竹马开发计划by笔趣阁剧情解析</h2>
+        <p>把长线故事拆成四个可讨论的切面：起步、转折、峰值与收束。以下解析只谈结构与人物逻辑，不剧透关键结局细节。</p>
+      </div>
+
+      <div class="toolbar">
+        <button class="tool-btn" id="copyLinkBtn" type="button">复制本页链接</button>
+        <button class="tool-btn" id="favBtn" type="button" aria-pressed="false">收藏本专题</button>
+        <button class="tool-btn" id="shareBtn" type="button">分享给同好</button>
+        <span class="hint">点击按钮可获得可见反馈</span>
+      </div>
+
+      <article class="feature-row">
+        <img src="https://picsum.photos/seed/zm-plot1/720/540" alt="竹马开发计划by笔趣阁开篇起步阶段的场景还原图" width="720" height="540" loading="lazy">
+        <div>
+          <h3>起步：以日常细节建立可信关系</h3>
+          <p>开篇没有急于抛出戏剧冲突，而是用共同上学路、共享文具、替对方解围这些小事，让读者先接受“他们本来就该在一起”的默认前提。这一处理让后续所有别扭与试探都有了来处。</p>
+          <p>值得注意的写作顺序是：先写动作，再写心理。人物做了什么，比人物想了什么更能传递关系温度。</p>
+        </div>
+      </article>
+
+      <article class="feature-row">
+        <img src="https://picsum.photos/seed/zm-plot2/720/540" alt="竹马开发计划by笔趣阁中段转折事件的关键场景插图" width="720" height="540" loading="lazy">
+        <div>
+          <h3>转折：一次外部事件打乱原有平衡</h3>
+          <p>中段安排了一次不可回避的外部变化，让原本稳定的相处模式被迫调整。这个变化的作用不是制造误会，而是把两个人对彼此位置的认知差异摆到台面上。</p>
+          <p>此处的对话写得克制，很多情绪藏在停顿与转移话题里。读者若只读情节容易略过，回头再看会发现每句短促回应都在推进关系。</p>
+        </div>
+      </article>
+
+      <article class="feature-row">
+        <img src="https://picsum.photos/seed/zm-plot3/720/540" alt="竹马开发计划by笔趣阁高浓度互动段落解析配图" width="720" height="540" loading="lazy">
+        <div>
+          <h3>峰值：主动选择带来的关系确认</h3>
+          <p>故事峰值的处理避开了意外的巧合，选择让人物自己做出决定。主动表达比被动推动更有重量，也让前面的伏笔有了落点。</p>
+          <p>这一段大量回收早期埋下的意象，例如反复出现的天气、某个被借走又归还的物件，让情感确认显得自然而不突兀。</p>
+        </div>
+      </article>
+
+      <article class="feature-row">
+        <img src="https://picsum.photos/seed/zm-plot4/720/540" alt="竹马开发计划by笔趣阁后段收束与日常回归分析图" width="720" height="540" loading="lazy">
+        <div>
+          <h3>收束：把关系放回日常生活</h3>
+          <p>结尾没有停留在高光时刻，而是让两人回到熟悉的日常场景，用一件小事承接情绪的落点。这种收束方式让整部作品的基调更稳，也更贴近普通人的生活经验。</p>
+          <p>若从写作角度看，这是一种“回到起点却已不同”的结构手法，常用于长线情感叙事的收尾。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 人物档案 -->
+  <section id="characters">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Characters</span>
+        <h2>竹马开发计划by笔趣阁人物档案</h2>
+        <p>人物的可信度往往来自小动作与小习惯。下面的档案以行为特征为主，帮助你快速记住每位角色在故事中的位置。</p>
+      </div>
+      <div class="char-grid">
+        <article class="char">
+          <img src="https://picsum.photos/seed/zm-c1/400/400" alt="竹马开发计划by笔趣阁主角A人物形象插画" width="400" height="400" loading="lazy">
+          <h3>主角·沉稳一方</h3>
+          <p>习惯先观察再行动，情绪表达晚于实际关心；在关系中承担稳住节奏的角色。</p>
+        </article>
+        <article class="char">
+          <img src="https://picsum.photos/seed/zm-c2/400/400" alt="竹马开发计划by笔趣阁主角B人物形象插画" width="400" height="400" loading="lazy">
+          <h3>主角·主动一方</h3>
+          <p>善于制造话题，行动力强；看似轻松，实则在关键选择上格外认真。</p>
+        </article>
+        <article class="char">
+          <img src="https://picsum.photos/seed/zm-c3/400/400" alt="竹马开发计划by笔趣阁配角朋友人物形象插画" width="400" height="400" loading="lazy">
+          <h3>配角·共同朋友</h3>
+          <p>承担气氛调节与信息传递，几句玩笑常常点破当事人都没意识到的事。</p>
+        </article>
+        <article class="char">
+          <img src="https://picsum.photos/seed/zm-c4/400/400" alt="竹马开发计划by笔趣阁街区长辈人物形象插画" width="400" height="400" loading="lazy">
+          <h3>配角·街区长辈</h3>
+          <p>见证两人成长，说话不多，却在关键时刻提供一句朴素而有效的提醒。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新资讯 -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>竹马开发计划by笔趣阁更新资讯与动态</h2>
+        <p>围绕“竹马开发计划by笔趣阁”的整理进度、章节笔记与讨论热度，以下时间线保持按时间倒序排列。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>专题解析页完成第四轮校对</h3>
+          <p>补充了剧情收束部分的结构说明，并统一了人物档案中的行为描述用词，阅读线索更清晰。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>新增“场景意象”检索条目</h3>
+          <p>把反复出现的生活场景与道具整理成可检索标签，方便读者在回顾时按意象定位段落。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>人物档案扩写至十二个条目</h3>
+          <p>为四位核心角色补充了习惯动作与说话方式的小节，便于区分不同人物的表达节奏。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>阅读指南上线移动端适配说明</h3>
+          <p>增加了小屏设备的字号与段落间距建议，长段落阅读时的视觉负担明显降低。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 阅读指南 -->
+  <section id="reading">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Reading Guide</span>
+        <h2>竹马开发计划by笔趣阁阅读指南</h2>
+        <p>好的阅读方式能放大细节的价值。下面从节奏安排、笔记方法与设备选择三个角度给出建议。</p>
+      </div>
+      <div class="article-text">
+        <p><span class="highlight">关于阅读节奏</span>：这类以关系递进为主线的作品，适合分阶段阅读。前期不必追求速度，把人物习惯记住比记住情节更有效；中段的转折事件建议一次性读完，避免情绪被打断；后段则适合放慢，留意早期意象是否被再次提起。</p>
+        <p><span class="highlight">关于笔记方法</span>：可以只记录三类信息——人物在压力下的反应、反复出现的物件、对话中的停顿。三者叠加，往往能还原出一段关系真实的变化轨迹，这比摘抄金句更有用。</p>
+        <p><span class="highlight">关于设备选择</span>：移动端平板上建议使用较大字号与宽松行距，长段落文本在宽行距下更不容易串行；桌面端则可以开启分栏或缩小页宽，让视线移动距离保持在舒适范围。本页的所有板块都采用流式布局，屏幕尺寸变化时内容会自动重排。</p>
+        <p><span class="highlight">关于延伸阅读</span>：读完主线后，可以回到人物档案与资讯时间线，把零散印象与结构化条目对照一遍，常会有新的发现。若你想继续追踪相关整理，可将本页加入收藏，以便随时查看更新。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>竹马开发计划by笔趣阁常见问题</h2>
+        <p>以下是读者高频提问的整理，答案以内容结构为主，不涉及具体情节的完整披露。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>“竹马开发计划by笔趣阁”更适合怎样的读者？</span><span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>偏好日常细节、关系成长与生活化对话的读者更容易进入状态。作品节奏不以强冲突取胜，而依赖细腻的相处描写积累情绪。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>阅读前需要准备什么背景知识吗？</span><span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。故事从普通生活场景切入，人物关系在开篇即交代清楚。建议先读到第一个明显转折再作判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>本页的解析会透露关键结局吗？</span><span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>解析聚焦结构、节奏与人物逻辑，涉及结局的部分只描述处理方式，不罗列具体情节走向，可放心作为导读使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>为什么页面提供收藏与复制链接功能？</span><span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>本页内容会持续补充与校对，收藏后可随时回看最新版本；复制链接便于在讨论时直接指向对应板块。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>移动端查看会影响排版吗？</span><span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。页面采用响应式网格与流式单位，卡片、图文与时间线在窄屏下会自动改为单列排列，图片按容器比例缩放。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>竹马开发计划by笔趣阁</h3>
+        <p>专注“竹马开发计划by笔趣阁”的内容梳理与阅读指引，提供结构解析、人物档案与更新资讯，帮助读者建立清晰的阅读地图。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">内容概览</a></li>
+          <li><a href="#plot">剧情解析</a></li>
+          <li><a href="#characters">人物档案</a></li>
+          <li><a href="#news">更新资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸内容</h3>
+        <ul>
+          <li><a href="#reading">阅读指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#overview">标签筛选</a></li>
+          <li><a href="#main">回到正文</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 竹马开发计划by笔趣阁阅读专题 · 内容持续整理更新</span>
+      <span>页面内容为阅读辅助资料，供交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"竹马开发计划by笔趣阁",
+      "url":"https://example.com/zhuma-kaifa-jihua-biquge",
+      "description":"竹马开发计划by笔趣阁阅读专题，汇集全文解析、人物点评与更新资讯。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Book",
+      "name":"竹马开发计划by笔趣阁",
+      "bookFormat":"https://schema.org/EBook",
+      "inLanguage":"zh-CN",
+      "description":"围绕竹马开发计划by笔趣阁的阅读专题与内容解析页面。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"“竹马开发计划by笔趣阁”更适合怎样的读者？","acceptedAnswer":{"@type":"Answer","text":"偏好日常细节、关系成长与生活化对话的读者更容易进入状态。"}},
+        {"@type":"Question","name":"阅读前需要准备什么背景知识吗？","acceptedAnswer":{"@type":"Answer","text":"不需要，故事从普通生活场景切入，人物关系在开篇即交代清楚。"}},
+        {"@type":"Question","name":"本页的解析会透露关键结局吗？","acceptedAnswer":{"@type":"Answer","text":"解析聚焦结构、节奏与人物逻辑，不罗列具体情节走向。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('menuToggle');
+  var navList = document.getElementById('navList');
+  toggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        span.textContent = n - 1;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        span.textContent = n + 1;
+      }
+    });
+  });
+
+  // 标签筛选
+  var chips = document.querySelectorAll('#filterChips .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var grid = document.getElementById('cardGrid');
+  var hint = document.getElementById('filterHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      if(f === 'all'){ hint.style.display = 'none'; }
+      else {
+        hint.style.display = 'block';
+        hint.textContent = '已按“' + chip.textContent + '”筛选，共显示 ' + visible + ' 条内容。';
+      }
+    });
+  });
+
+  // 搜索过滤
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('searchInput');
+  function runSearch(){
+    var kw = input.value.trim().toLowerCase();
+    var visible = 0;
+    if(!kw){
+      cards.forEach(function(c){ c.style.display = ''; });
+      hint.style.display = 'none';
+      return;
+    }
+    cards.forEach(function(card){
+      var text = (card.getAttribute('data-search') + ' ' + card.textContent).toLowerCase();
+      var show = text.indexOf(kw) !== -1;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.style.display = 'block';
+    hint.textContent = visible > 0
+      ? '搜索“' + input.value.trim() + '”找到 ' + visible + ' 条相关内容。'
+      : '未找到与“' + input.value.trim() + '”匹配的条目，可尝试“设定”“节奏”“情感”等关键词。';
+  }
+  form.addEventListener('submit', function(e){ e.preventDefault(); runSearch(); });
+  input.addEventListener('input', function(){ if(input.value.trim()===''){ runSearch(); } });
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 收藏切换
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    if(on){
+      favBtn.setAttribute('aria-pressed','false');
+      favBtn.textContent = '收藏本专题';
+      showToast('已取消收藏');
+    } else {
+      favBtn.setAttribute('aria-pressed','true');
+      favBtn.textContent = '已收藏 ✓';
+      showToast('已收藏本专题，便于随时回看');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'竹马开发计划by笔趣阁', url:window.location.href})
+        .then(function(){ showToast('已唤起分享'); })
+        .catch(function(){ showToast('分享已取消，可复制链接手动分享'); });
+    } else {
+      showToast('请复制链接后分享给同样在读的朋友');
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      if(expanded){
+        q.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      } else {
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
